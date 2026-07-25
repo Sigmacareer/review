@@ -1,7 +1,7 @@
 /* Sigma Career Academy — Review App
    Minimal cache-first service worker for offline support. */
 
-const CACHE_NAME = "sigma-review-app-v1";
+const CACHE_NAME = "sigma-review-app-v2";
 const ASSETS = [
   "./",
   "./index.html",
